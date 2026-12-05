@@ -31,7 +31,7 @@
     "events": "^3.0.0",
     "express-session": "^1.18.2",
     "face-api.js": "^0.18.0",
-    "http-proxy-middleware": "^2.0.10",
+    "http-proxy-middleware": "^2.0.12",
     "md5": "^2.2.1",
     "net": "^1.0.2",
     "node-uuid": "^1.4.8",
